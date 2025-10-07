@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="CUATRO\**" />
+    <Compile Remove="DOS\**" />
+    <Compile Remove="NUEVE\**" />
+    <Compile Remove="OCHO\**" />
+    <Compile Remove="QUINTO\**" />
+    <Compile Remove="SEIS\**" />
+    <Compile Remove="SIETE\**" />
+    <Compile Remove="TRES\**" />
+    <Compile Remove="UNO\**" />
+    <EmbeddedResource Remove="CUATRO\**" />
+    <EmbeddedResource Remove="DOS\**" />
+    <EmbeddedResource Remove="NUEVE\**" />
+    <EmbeddedResource Remove="OCHO\**" />
+    <EmbeddedResource Remove="QUINTO\**" />
+    <EmbeddedResource Remove="SEIS\**" />
+    <EmbeddedResource Remove="SIETE\**" />
+    <EmbeddedResource Remove="TRES\**" />
+    <EmbeddedResource Remove="UNO\**" />
+    <None Remove="CUATRO\**" />
+    <None Remove="DOS\**" />
+    <None Remove="NUEVE\**" />
+    <None Remove="OCHO\**" />
+    <None Remove="QUINTO\**" />
+    <None Remove="SEIS\**" />
+    <None Remove="SIETE\**" />
+    <None Remove="TRES\**" />
+    <None Remove="UNO\**" />
+  </ItemGroup>
+
+</Project>
